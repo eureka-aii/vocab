@@ -1,0 +1,6 @@
+{
+  "name": "LexiRush",
+  "description": "Fast-paced offline arcade English vocabulary quiz game for SAT, GRE, and IELTS prep with streak multipliers and mastery tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,114 @@
+<resources>
+    <string name="app_name">LexiRush</string>
+    <string name="tagline">Arcade Exam Vocab</string>
+    <string name="nav_play">Play</string>
+    <string name="nav_words">Words</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="hero_kicker">SAT • GRE • IELTS</string>
+    <string name="hero_title">Beat the Clock.\nBuild Your Streak.</string>
+    <string name="hero_play_cta">PLAY NOW</string>
+
+    <string name="stat_best_score">Best</string>
+    <string name="stat_best_streak">Streak</string>
+    <string name="stat_mastered">Mastered</string>
+
+    <string name="section_exam_track">Choose Exam Track</string>
+    <string name="section_game_modes">Game Modes</string>
+    <string name="track_all">All</string>
+    <string name="track_sat">SAT</string>
+    <string name="track_gre">GRE</string>
+    <string name="track_ielts">IELTS</string>
+
+    <string name="mode_rush_title">Arcade Rush</string>
+    <string name="mode_rush_desc">3 hearts, speed bonuses, endless waves</string>
+    <string name="mode_blitz_title">60s Blitz</string>
+    <string name="mode_blitz_desc">Race the clock for max combo score</string>
+    <string name="mode_drill_title">Exam Drill</string>
+    <string name="mode_drill_desc">15-word focused high-yield round</string>
+    <string name="mode_review_title">Weak Words</string>
+    <string name="mode_review_desc">Rematch words you missed earlier</string>
+
+    <string name="quiz_prompt_definition">What does this word mean?</string>
+    <string name="quiz_prompt_synonym">Pick the closest synonym</string>
+    <string name="quiz_prompt_cloze">Fill in the missing word</string>
+    <string name="quiz_next">Next Word</string>
+    <string name="quiz_see_results">See Results</string>
+    <string name="quiz_pause_title">Game Paused</string>
+    <string name="quiz_resume">Resume</string>
+    <string name="quiz_quit">Exit to Hub</string>
+    <string name="quiz_timeout">Time’s Up!</string>
+    <string name="quiz_correct">Nailed It!</string>
+    <string name="quiz_wrong">Not Quite!</string>
+    <string name="quiz_streak_prefix">STREAK</string>
+    <string name="quiz_speed_bonus">SPEED BONUS</string>
+
+    <string name="results_new_best">NEW HIGH SCORE!</string>
+    <string name="results_round_complete">ROUND COMPLETE</string>
+    <string name="results_score_label">Final Score</string>
+    <string name="results_accuracy">Accuracy</string>
+    <string name="results_best_streak">Best Streak</string>
+    <string name="results_correct">Correct</string>
+    <string name="results_missed_title">Words to Review</string>
+    <string name="results_perfect_run">Flawless round! Zero missed words.</string>
+    <string name="results_play_again">Play Again</string>
+    <string name="results_drill_missed">Drill Missed</string>
+    <string name="results_home">Back to Hub</string>
+
+    <string name="words_title">Word Bank</string>
+    <string name="words_search_hint">Search words or meanings…</string>
+    <string name="words_filter_all">All</string>
+    <string name="words_filter_mastered">Mastered</string>
+    <string name="words_filter_learning">Learning</string>
+    <string name="words_filter_review">Needs Review</string>
+    <string name="words_empty">No matching words found</string>
+    <string name="words_empty_tip">Try a different search or filter chip.</string>
+    <string name="words_synonym_label">Synonym</string>
+    <string name="words_antonym_label">Antonym</string>
+    <string name="words_example_label">In Context</string>
+
+    <string name="stats_title">Arcade Stats</string>
+    <string name="stats_mastery_title">Library Mastery</string>
+    <string name="stats_by_track">Accuracy by Track</string>
+    <string name="stats_top_runs">Top Local Runs</string>
+    <string name="stats_no_runs">No games played yet</string>
+    <string name="stats_no_runs_tip">Jump into Arcade Rush to set your first record!</string>
+    <string name="stats_total_games">Games</string>
+    <string name="stats_total_answered">Answered</string>
+    <string name="stats_overall_acc">Accuracy</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_timer_title">Question Timer Pace</string>
+    <string name="settings_timer_rapid">Rapid (10s)</string>
+    <string name="settings_timer_standard">Standard (12s)</string>
+    <string name="settings_timer_steady">Steady (20s)</string>
+    <string name="settings_feedback_section">Gameplay Feel</string>
+    <string name="settings_haptics_title">Haptic Feedback</string>
+    <string name="settings_haptics_desc">Vibrate on taps, streaks, and misses</string>
+    <string name="settings_sound_title">Arcade Sound FX</string>
+    <string name="settings_sound_desc">Synthesized beeps for correct, combo, and timeout</string>
+    <string name="settings_auto_next_title">Auto-Advance Beat</string>
+    <string name="settings_auto_next_desc">Automatically move to the next word after answering</string>
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_dark_mode_title">Neon Night Theme</string>
+    <string name="settings_dark_mode_desc">Switch between Arcade Daylight and Neon Night</string>
+    <string name="settings_data_section">Local Data</string>
+    <string name="settings_reset_title">Reset Progress</string>
+    <string name="settings_reset_desc">Clear high scores, run history, and mastery badges</string>
+    <string name="settings_reset_confirm_title">Reset all progress?</string>
+    <string name="settings_reset_confirm_body">This removes all saved scores, streaks, and word mastery stats on this device. Your bundled word library stays intact.</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_reset_action">Reset</string>
+    <string name="settings_offline_note">100% offline • No account required</string>
+
+    <string name="cd_hero_banner">LexiRush arcade illustration with open book, stars, and lightning bolt</string>
+    <string name="cd_trophy">Golden trophy with flame and confetti stars</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_heart_full">Heart remaining</string>
+    <string name="cd_heart_empty">Heart lost</string>
+    <string name="cd_streak_flame">Active streak flame</string>
+    <string name="cd_expand_word">Expand word details</string>
+</resources>
